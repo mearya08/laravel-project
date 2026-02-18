@@ -1,0 +1,167 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #fff8f2; 
+  border-bottom: 2px solid #c7a17a;
+}
+
+.navbar-brand svg {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover svg {
+  transform: scale(1.1);
+}
+
+.brand-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+  color: #3D2B1F;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #3D2B1F !important;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover {
+  color: #C47E53 !important;
+  border-bottom: 2px solid #C47E53;
+}
+
+
+/*BANNER*/
+.contact-header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.4)), url('/images/sea.jpg') center/cover no-repeat;
+      height: 20vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .contact-header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+
+  
+/* GALLERY GRID */
+.gallery-grid {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px; /* Uniform height for all images */
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+/* More Button */
+.more-button-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.more-button {
+  background-color: #C47E53;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.more-button:hover {
+  background-color: #3D2B1F;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+
+/*FOOTER*/
+.footer {
+  background-color: #836a54; 
+  color: #f2e7d5;
+}
+
+.footer-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #f5d7a8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer a {
+  color: #f2e7d5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #f5d7a8;
+}
+
+.footer ul {
+  padding: 0;
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 6px;
+}
+
+.footer .social-links a {
+  font-size: 1.4rem;
+  margin-right: 10px;
+  color: #f2e7d5;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: #f5d7a8;
+  transform: scale(1.1);
+}
+
+.footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}

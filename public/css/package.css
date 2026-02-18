@@ -1,0 +1,196 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #fff8f2; 
+  border-bottom: 2px solid #c7a17a;
+}
+
+.navbar-brand svg {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover svg {
+  transform: scale(1.1);
+}
+
+.brand-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+  color: #3D2B1F;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #3D2B1F !important;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover {
+  color: #C47E53 !important;
+  border-bottom: 2px solid #C47E53;
+}
+
+
+/*BANNER*/
+.contact-header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.4)), url('/images/pack.jpg') center/cover no-repeat;
+      height: 20vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .contact-header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+
+/* Section */
+
+
+#packages {
+  padding: 40px 20px;
+  background: #f5f7f6;
+  font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #1b593e;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  background: #fffdf4;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+/* Card Body */
+.card-body h5 {
+  font-size: 18px;
+  color: #145239;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive: remove hover effect on mobile */
+@media (max-width: 768px) {
+  .card:hover {
+    transform: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .card:hover .card-img-top {
+    transform: none;
+  }
+}
+
+
+.btn {
+  display: block;
+  text-align: center;
+  width: 20%;
+  background: #ba7042;
+  color: #fff;
+  padding: 10px 0;
+  margin: 20px auto 0 auto;
+  border-radius: 6px;
+}
+.btn:hover {
+  background: #773e1a;
+}
+
+@media (max-width: 576px) {
+  section#booking form {
+    padding: 15px !important;
+  }
+}
+
+
+
+
+
+
+
+/*FOOTER*/
+.footer {
+  background-color: #836a54; 
+  color: #f2e7d5;
+}
+
+.footer-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #f5d7a8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer a {
+  color: #f2e7d5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #f5d7a8;
+}
+
+.footer ul {
+  padding: 0;
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 6px;
+}
+
+.footer .social-links a {
+  font-size: 1.4rem;
+  margin-right: 10px;
+  color: #f2e7d5;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: #f5d7a8;
+  transform: scale(1.1);
+}
+
+.footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
